@@ -1,5 +1,5 @@
 
-# Ulrich Motosport – Monorepo
+# Ulrich Motosport – Monoreporte
 
 Das Projekt besteht jetzt aus drei logisch getrennten Bereichen:
 
